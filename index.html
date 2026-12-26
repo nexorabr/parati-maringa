@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Panificadora Confeitaria Parati | Maringá</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--cafe:#2b1a10;--cafe2:#3d2616;--trigo:#f2b705;--tijolo:#8a3b1a;--creme:#fff6e0;--areia:#f3e3bd;--gut:20px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{font-family:Figtree,sans-serif;background:var(--creme);color:var(--cafe);font-size:17px;line-height:1.55}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Yeseva One',serif;font-weight:400;line-height:1.05}
+section{padding:64px var(--gut)}
+.in{max-width:1120px;margin:0 auto}
+.k{font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--tijolo);margin-bottom:12px}
+.dark .k{color:var(--trigo)}
+h2{font-size:clamp(34px,8vw,56px);margin-bottom:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:var(--trigo);color:var(--cafe);font-weight:800;text-decoration:none;border:3px solid var(--cafe);box-shadow:5px 5px 0 var(--cafe);border-radius:6px}
+.dark .btn{border-color:var(--trigo);box-shadow:5px 5px 0 #000;border-color:var(--creme)}
+.btn.line{background:transparent;color:var(--creme);box-shadow:none;border-color:var(--creme)}
+/* topo */
+.top{background:var(--cafe);color:var(--creme);padding:0}
+.top .pic{aspect-ratio:4/3;overflow:hidden}.top .pic img{width:100%;height:100%;object-fit:cover}
+.top .tx{padding:36px var(--gut) 52px}
+.top h1{font-size:clamp(44px,13vw,92px);margin-bottom:18px}.top h1 em{font-style:normal;color:var(--trigo)}
+.top p{max-width:34em;opacity:.92;margin-bottom:26px}
+.bt{display:flex;gap:14px;flex-wrap:wrap}
+.nav{background:linear-gradient(var(--cafe),rgba(43,26,16,0));position:absolute;left:0;right:0;top:0;z-index:3;display:flex;justify-content:space-between;align-items:center;padding:14px var(--gut);color:var(--creme)}
+.nav b{font-family:'Yeseva One';font-size:22px;font-weight:400}.nav .btn{min-height:42px;padding:0 16px;font-size:15px;box-shadow:3px 3px 0 #000;border-color:var(--creme)}
+.top{position:relative}
+.nota{background:var(--trigo);color:var(--cafe);padding:18px var(--gut);text-align:center;font-weight:800;border-top:4px solid var(--cafe);border-bottom:4px solid var(--cafe)}
+.nota span{font-family:'Yeseva One';font-size:30px;margin-right:8px}
+/* vitrine */
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:#fff;border:3px solid var(--cafe);box-shadow:6px 6px 0 var(--trigo);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.card .pic{aspect-ratio:1/1}.card .pic img{width:100%;height:100%;object-fit:cover}
+.cb{padding:14px 14px 18px;display:flex;flex-direction:column;gap:8px;flex:1}.cb h3{font-size:22px}.cb p{font-size:15px;flex:1}
+.pedir{display:inline-flex;align-items:center;justify-content:center;min-height:48px;background:var(--cafe);color:var(--trigo);font-weight:800;text-decoration:none;border-radius:4px}
+.card:last-child:nth-child(odd){grid-column:1/-1}
+.card:last-child:nth-child(odd) .pic{aspect-ratio:16/9}
+/* casa */
+.dark{background:var(--cafe2);color:var(--creme)}
+.casa .lj{margin-top:26px}.casa .lj .pic{border:3px solid var(--trigo);box-shadow:8px 8px 0 #000}.casa .pic img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.casa p.fr{font-family:'Yeseva One';font-size:clamp(26px,6.4vw,44px);line-height:1.15;max-width:22em}
+.casa .tx{display:grid;gap:8px}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.gal img{width:100%;height:100%;object-fit:cover;border:3px solid var(--cafe);border-radius:6px}
+.gal .g1{grid-column:1/-1;aspect-ratio:16/10}.gal .g2{aspect-ratio:4/5}.gal .g3{aspect-ratio:4/5}.gal .g4{grid-column:1/-1;aspect-ratio:16/10}
+/* depoimentos */
+.dep{display:grid;gap:18px}
+.dep blockquote{background:var(--creme);color:var(--cafe);padding:24px;border-radius:6px;border-left:10px solid var(--trigo)}
+.dep blockquote p{margin-bottom:12px}.dep cite{font-style:normal;font-weight:800;font-size:15px;color:var(--tijolo)}
+/* pedido */
+.ped{background:var(--trigo)}
+form{background:var(--creme);border:3px solid var(--cafe);box-shadow:8px 8px 0 var(--cafe);padding:24px;border-radius:6px;display:grid;gap:14px}
+fieldset{border:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}legend{font-weight:800;margin-bottom:12px}
+fieldset label{padding:10px 16px;border:2px solid var(--cafe);border-radius:99px;background:#fff;font-weight:600;display:flex;align-items:center}
+fieldset label:has(input[type=checkbox]:checked){background:var(--cafe);color:var(--trigo)}
+fieldset label:has(:focus-visible){outline:3px solid var(--tijolo);outline-offset:2px}
+form input[type=text]{border:2px solid var(--cafe);border-radius:6px;padding:0 14px;background:#fff;font-family:inherit;color:var(--cafe)}
+form [data-msg]{background:var(--areia);padding:14px;border-radius:6px;font-size:15px}
+/* duvidas */
+details{border-bottom:2px solid var(--cafe);}summary{font-weight:800;font-size:18px;padding:6px 0}details p{padding:0 0 18px;max-width:40em}
+/* horario */
+.hor{display:grid;gap:30px}
+.hor ul{list-style:none;padding:0}.hor li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid rgba(255,246,224,.3)}
+.hor .end{font-size:20px;margin-bottom:20px}
+footer{background:#1b0f08;color:var(--creme);padding:36px var(--gut) 110px;font-size:14px;text-align:center}
+.fixo{position:fixed;left:var(--gut);right:var(--gut);bottom:14px;z-index:9;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}.fixo .btn{width:100%}
+@media(min-width:900px){
+ section{padding:96px 40px}.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:760px;align-items:stretch}
+ .top .pic{aspect-ratio:auto;order:2;height:100%}.top .tx{order:1;align-self:center;padding:120px 56px 80px 56px}
+ .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}.card:last-child:nth-child(odd){grid-column:auto}.card:last-child:nth-child(odd) .pic{aspect-ratio:1/1}
+ .grid .card:nth-child(4){grid-column:1/2}
+ .casa .in{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}.casa .lj{margin:0}
+ .gal{grid-template-columns:repeat(4,minmax(0,1fr))}.gal .g1,.gal .g4{grid-column:span 2;aspect-ratio:auto}.gal .g2,.gal .g3{aspect-ratio:auto}.gal img{min-height:300px}
+ .dep{grid-template-columns:1fr 1fr}.hor{grid-template-columns:1fr 1fr}
+ .fixo{display:none}.ped .in{max-width:760px}
+}
+</style></head><body>
+<header class="top">
+ <div class="nav"><b>Parati</b><a data-btn data-botao-topo class="btn" href="https://wa.me/5544999329123?text=Oi%2C%20Parati%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+ <div class="pic"><img src="img/queijo-real.jpg" alt="Pão de queijo e café na Parati" fetchpriority="high"></div>
+ <div class="tx">
+  <p class="k" data-abre="0" style="color:var(--trigo);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:13px">Panificadora e Confeitaria · Maringá</p>
+  <h1 data-abre="1">Café, pão de queijo e <em>salgado quente.</em></h1>
+  <p data-abre="2">Pães, salgados, doces e bolos na Zona 04, perto do centro de Maringá. Escolha o que quer e peça pelo WhatsApp.</p>
+  <div class="bt" data-abre="3" data-cta-topo><a data-btn class="btn" href="https://wa.me/5544999329123?text=Oi%2C%20Parati%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Fazer meu pedido</a><a data-btn class="btn line" href="#vitrine">Ver a vitrine</a></div>
+ </div>
+</header>
+<div class="nota"><span>4,5</span> no Google · 1.321 avaliações</div>
+<section id="vitrine"><div class="in"><p class="k">Vitrine</p><h2>O que sai do balcão</h2><div class="grid"><article class="card" data-entra="foto"><div class="pic"><img src="img/queijo-real.jpg" alt="Pão de queijo" loading="lazy"></div><div class="cb"><h3>Pão de queijo</h3><p>Dourado, redondo e quentinho, do jeito que combina com um café.</p><a data-btn class="pedir" href="https://wa.me/5544999329123?text=Oi%2C%20Parati%21%20Vim%20pelo%20site%20e%20quero%20p%C3%A3o%20de%20queijo.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/salg-real.jpg" alt="Salgados assados" loading="lazy"></div><div class="cb"><h3>Salgados assados</h3><p>A vitrine de salgados assados, com enroladinhos e folhados.</p><a data-btn class="pedir" href="https://wa.me/5544999329123?text=Oi%2C%20Parati%21%20Vim%20pelo%20site%20e%20quero%20salgados%20assados.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/doce.jpg" alt="Doces e cafés" loading="lazy"></div><div class="cb"><h3>Doces e cafés</h3><p>Um doce na chapa com o cafezinho, para a pausa da tarde.</p><a data-btn class="pedir" href="https://wa.me/5544999329123?text=Oi%2C%20Parati%21%20Vim%20pelo%20site%20e%20quero%20doces%20e%20caf%C3%A9.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/coxinha-real.jpg" alt="Coxinha" loading="lazy"></div><div class="cb"><h3>Coxinha</h3><p>Coxinha dourada, na casa e no prato.</p><a data-btn class="pedir" href="https://wa.me/5544999329123?text=Oi%2C%20Parati%21%20Vim%20pelo%20site%20e%20quero%20coxinha.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/embalados.jpg" alt="Doces e biscoitos embalados" loading="lazy"></div><div class="cb"><h3>Doces e biscoitos embalados</h3><p>Embalados na gôndola, prontos para levar para casa.</p><a data-btn class="pedir" href="https://wa.me/5544999329123?text=Oi%2C%20Parati%21%20Vim%20pelo%20site%20e%20quero%20os%20doces%20e%20biscoitos%20embalados.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article></div></div></section>
+<section class="dark casa"><div class="in"><div class="tx"><p class="k">A casa</p><p class="fr" data-palavras>Um balcão cheio, mesas para sentar com calma e café na mão. A Parati fica na Avenida Doutor Luiz Teixeira Mendes, 1137.</p></div><div class="lj" data-entra="foto"><div class="pic"><img src="img/loja.jpg" alt="Salão da Parati com balcão e mesas" loading="lazy"></div></div></div></section>
+<section><div class="in"><p class="k">Galeria</p><h2>Olha por dentro</h2><div class="gal"><img class="g1" src="img/vitrine.jpg" alt="Vitrine de salgados assados" loading="lazy"><img class="g2" src="img/gondola.jpg" alt="Gôndola com doces e biscoitos embalados" loading="lazy"><img class="g3" src="img/doce.jpg" alt="Doce com café" loading="lazy"><img class="g4" src="img/queijo-real.jpg" alt="Pão de queijo com café" loading="lazy"></div></div></section>
+<section class="dark"><div class="in"><p class="k">No Google</p><h2>Quem deu 5 estrelas</h2><div class="dep">
+<blockquote data-entra="sobe"><p>“O local oferece uma grande variedade de pães, salgados, doces, bolos e opções para café da manhã ou lanche ao longo do dia. O espaço é limpo, organizado e agradável para fazer uma refeição rápida ou sentar com calma para um café.”</p><cite>Marcelo S. · no Google</cite></blockquote>
+<blockquote data-entra="sobe"><p>“Muita variedade e comida saborosa e bem feita. O ambiente é limpo e tem bom atendimento!”</p><cite>Dicas da I. · no Google</cite></blockquote></div></div></section>
+<section class="ped" id="pedido"><div class="in"><p class="k" style="color:var(--cafe)">Monte o pedido</p><h2>O que vai hoje?</h2>
+<form data-pedido="5544999329123" data-oi="Oi, Parati! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>Marque o que você quer</legend><label><input type="checkbox" value="pão de queijo" checked>pão de queijo</label><label><input type="checkbox" value="salgados assados">salgados assados</label><label><input type="checkbox" value="coxinha">coxinha</label><label><input type="checkbox" value="doces">doces</label><label><input type="checkbox" value="café">café</label><label><input type="checkbox" value="biscoitos embalados">biscoitos embalados</label></fieldset>
+<label for="det" style="font-weight:800">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Parati! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="btn" href="https://wa.me/5544999329123?text=Oi%2C%20Parati%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section><div class="in"><p class="k">Dúvidas</p><h2>Antes de pedir</h2>
+<details><summary>Como faço meu pedido?</summary><p>Marque o que quer no formulário acima e envie. A mensagem chega pronta no WhatsApp da Parati.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, pelo WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>De segunda a sábado, das 6h30 às 20h. Domingo, das 6h30 às 13h30.</p></details>
+<details><summary>Onde fica?</summary><p>Avenida Doutor Luiz Teixeira Mendes, 1137, Zona 04, Maringá, perto do centro.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details></div></section>
+<section class="dark"><div class="in hor"><div><p class="k">Horário e endereço</p><h2>Venha tomar um café</h2><p class="end">Av. Dr. Luiz Teixeira Mendes, 1137<br>Zona 04, Maringá - PR</p><a data-btn class="btn" href="https://wa.me/5544999329123?text=Oi%2C%20Parati%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+<ul><li><span>Segunda a sexta</span><b>6h30 às 20h</b></li><li><span>Sábado</span><b>6h30 às 20h</b></li><li><span>Domingo</span><b>6h30 às 13h30</b></li></ul></div></section>
+<footer>Panificadora Confeitaria Parati · Maringá, PR</footer>
+<div class="fixo" id="fx"><a data-btn class="btn" href="https://wa.me/5544999329123?text=Oi%2C%20Parati%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>addEventListener('scroll',()=>document.getElementById('fx').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
